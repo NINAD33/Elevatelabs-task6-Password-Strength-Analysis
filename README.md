@@ -22,22 +22,22 @@ The following data was compiled by testing varying password configurations using
 ### Test Case 1: Base Baseline (Very Weak)
 * **Analysis:** Utilizing common terms and sequential numbers offers zero security. Automated tools compromise this instantly regardless of the encryption strength.
 * **Evidence:**
-  ![Test Case 1](./screenshots/scrrenshot-1.png)
+  ![Test Case 1](./Screenshots/screenshot-1.png)
 
 ### Test Case 2: Predictable Pattern (Weak)
 * **Analysis:** Capitalization and a current year do not protect a short string. While an online system throttling guesses can delay an attacker, an offline attack against a leaked database can crack this in a mere 3 hours.
 * **Evidence:**
-  ![Test Case 2](./screenshots/screenshot-2.png)
+  ![Test Case 2](./Screenshots/screenshot-2.png)
 
 ### Test Case 3: High Random Alphanumeric (Fair)
 * **Analysis:** Mixing uppercase, lowercase, numbers, and symbols vastly scales the search space. This boosts the offline crack time to 582 years despite being under the recommended 12-character limit.
 * **Evidence:**
-  ![Test Case 3](./screenshots/screenshot-3.png)
+  ![Test Case 3](./Screenshots/screenshot-3.png)
 
 ### Test Case 4: Long Passphrase (Very Strong)
 * **Analysis:** Demonstrates the ultimate defense: **length**. By combining 4 random words with symbols and numbers, entropy reaches ~169 bits, moving the crack horizon out to greater than a trillion years.
 * **Evidence:**
-  ![Test Case 4](./screenshots/screenshot-4.png)
+  ![Test Case 4](./Screenshots/screenshot-4.png)
 
 ---
 
